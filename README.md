@@ -43,5 +43,6 @@ The project demonstrates modern frontend tooling, REST API integration, authenti
 - Git & GitHub
 - ESLint
 - Nodemon
-
+- Gemini Api
 ---
+
